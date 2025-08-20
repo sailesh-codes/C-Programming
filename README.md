@@ -1,4 +1,4 @@
-C Programming Daily Practice Repository 🔧
+C Programming Daily Practice Repository 
 
 "The best way to learn C is to write C programs." - Brian Kernighan
 
